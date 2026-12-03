@@ -1,6 +1,4 @@
-
-
-_**WITHOUT DARKNESS, THERE WOULD BE NO LIGHT**_
+_**"I wasn't born a ghost, I was molded over a lifetime."**_
 
 ```c
      ___     _____       _________            __
