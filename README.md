@@ -1,4 +1,4 @@
-_**"I wasn't born a ghost, I was molded over a lifetime."**_
+_**"I wasn't born a ghost, I was molded over billions of lifetimes..."**_
 
 ```c
      ___     _____       _________            __
